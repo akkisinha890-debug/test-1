@@ -1,0 +1,6 @@
+What I learned about GitHub:
+
+1. A repository stores project files.
+2. Branches allow us to work separately.
+3. Pull requests help review changes.
+4. Merging combines changes into the main branch.
